@@ -153,7 +153,7 @@ async def cmd_user_stats(message: types.Message):
         logger.error(f"Ошибка в команде smena_: {e}")
         await message.answer("❌ Произошла ошибка при получении статистики пользователя")
 
-# ===== ОБРАБОТЧИКИ CALLBACK =====
+# Callbackend_ifelse_answer 
 
 @dp.callback_query_handler(lambda c: c.data.startswith('shift_'))
 async def process_shift_actions(callback_query: types.CallbackQuery):
@@ -470,4 +470,5 @@ if __name__ == '__main__':
         logger.error(f"❌ Критическая ошибка: {e}")
     finally:
         # Гарантированная очистка ресурсов
+
         asyncio.run(on_shutdown(dp))
